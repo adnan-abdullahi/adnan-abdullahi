@@ -1,86 +1,88 @@
-## Hi there 👋
+# Adnan Abdullahi
 
-# Assalāmu ʿalaykum 👋
+**Computer Scientist • Engineer**
 
-I'm Adnan Abdullahi.
-Software Engineer | Educator | Builder
+[Live Portfolio](https://adnanabdullahi.com) · [Contact](https://adnanabdullahi.com/#/contact) · [LinkedIn](https://www.linkedin.com/in/adnan-abdullahi-a85322172/)
 
-## About Me
+---
 
-I'm a software engineer passionate about building technology that creates lasting educational and societal impact.
+## About & Engineering Approach
 
-My interests span software engineering, artificial intelligence, education, and institution building. I enjoy transforming ideas into practical software, documenting my learning journey, and creating resources that help others become better builders.
+I am a computer scientist and engineer developing my practice around understanding people and problems, making deliberate decisions under uncertainty, building practical systems, and verifying outcomes against observable evidence.
 
-I believe technology should not only solve problems—it should develop people.
+My professional experience also includes teaching Computer Science and supporting practical learning in programming and web development.
 
-## Mission
+Project 01 follows this engineering principle:
 
-My mission is to build technology, develop people, and establish institutions that create lasting positive impact.
+> Understand → Push Forward Under Uncertainty → Evaluate → Identify Gaps → Iterate → Establish Sufficient Clarity
 
-Through TechBridge Academy and HudāVerse, I hope to contribute to a future where technology, education, and ethical leadership work together to improve lives.
+Technology — including AI-assisted tooling — is an instrument that supports engineering work, while human understanding, judgment, verification, and responsibility remain central.
 
-## Currently Working On
+---
 
-- Completing my Full-Stack Engineering journey
-- Building with Python, Django, and MySQL
-- Developing TechBridge Academy
-- Developing HudāVerse
-- Exploring Artificial Intelligence
-- Improving Software Architecture skills
-- Documenting my engineering journey
+## Featured Project: Project 01 — Professional Engineering Portfolio
 
-## Tech Stack
+This repository contains the codebase and engineering record for **Project 01**, an inspectable full-stack engineering portfolio designed as an evidence and evaluation system rather than a static list of claims.
 
-### Frontend
+- **Live Portfolio:** [adnanabdullahi.com](https://adnanabdullahi.com)
+- **Lifecycle Status:** Stages 01–09 are complete and accepted (2026-11-15). Stage 10 (Reflection and Growth) is temporarily on hold while proposed Version 1.01 enhancements undergo discovery research.
+- **Architecture:**
+  - **Frontend (`app/`):** Vue 3, TypeScript and Vite single-page application, using hash-based routing and served through Cloudflare Workers.
+  - **Backend (`backend/`):** Python, Django 5.2 LTS and Django REST Framework, providing a backend API hosted on Render.
+  - **Data & Email:** TiDB Cloud Serverless for contact-data persistence, with Resend for email notifications.
+- **Verification & Evaluation:**
 
-- HTML5
-- CSS3
-- JavaScript
+  The application underwent automated backend and frontend testing, browser-based end-to-end testing, and accessibility checks.
 
-### Backend
+  Production verification covered application routing, responsive behaviour, contact-data persistence, email delivery, health monitoring and origin protection.
 
-- Python
-- Django
-- MySQL
+  Detailed test results and evaluation records are documented in the repository.
 
-### Tools
+---
 
-- Git
-- GitHub
-- VS Code
+## Technology Stack
 
-### Learning Next
+### Implemented Application & Infrastructure
 
-- Docker
-- Linux
-- Cloud
-- AI Engineering
+- **Frontend:** Vue 3, TypeScript, Vite, Vue Router, HTML5, CSS3
+- **Backend:** Python, Django 5.2 LTS, Django REST Framework, Gunicorn, PyMySQL
+- **Database & Delivery:** TiDB Cloud Serverless, MySQL (local development), Resend HTTPS API
+- **Hosting & Edge Security:** Cloudflare Workers, Cloudflare DNS, Render
 
-## Featured Projects
+### Design, Testing & Development Tooling
 
-Coming Soon...
+- **Design & Specification:** Penpot, Spec Kit
+- **Automated Testing:** Vitest, Playwright, `@axe-core/playwright`
+- **Version Control:** Git, GitHub
 
-- 🌐 Portfolio
-- 🏛 TechBridge Platform
-- 🌙 HudāVerse
-- 📚 Frontend Engineering Series
+---
 
-## Engineering Journey
+## Repository Navigation
 
-I believe mastery is built through deliberate practice and continuous learning.
+- [`app/`](app/) — Vue 3 and TypeScript frontend application
+- [`backend/`](backend/) — Django REST Framework backend API
+- [`docs/PROJECT-01.md`](docs/PROJECT-01.md) — Project record and stage progression
+- [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — Production deployment architecture and verification
+- [`docs/STAGE-08-ENGINEERING-IMPLEMENTATION.md`](docs/STAGE-08-ENGINEERING-IMPLEMENTATION.md) — Engineering implementation and browser verification records
+- [`docs/STAGE-09-EVALUATION.md`](docs/STAGE-09-EVALUATION.md) — Evaluation and production verification
+- [`docs/PORTFOLIO-ENHANCEMENT-RESEARCH.md`](docs/PORTFOLIO-ENHANCEMENT-RESEARCH.md) — Discovery charter for proposed Version 1.01 enhancements
+- [`docs/STAGE-10-REFLECTION-AND-GROWTH.md`](docs/STAGE-10-REFLECTION-AND-GROWTH.md) — Stage 10 reflection record
+- [`journal/`](journal/) — Chronological engineering records
+- [`specs/`](specs/) — Functional specifications, data models and UI contracts
+- [`tests/`](tests/) — Frontend unit, accessibility and end-to-end tests
 
-This GitHub profile documents my journey from learning software engineering fundamentals to designing scalable systems, building educational platforms, and contributing to meaningful technology.
+---
 
-Every repository represents another step in that journey.
+## Current Focus
 
-## Engineering Philosophy
+- Operating and maintaining the live Project 01 portfolio.
+- Conducting discovery-only research into two proposed Version 1.01 enhancements: an **AI Portfolio Assistant** and a **Downloadable CV**. Neither is implemented or authorised for implementation.
+- Deepening practical capability in backend architecture, relational database design and systems integration.
 
-I don't just want to write software.
+---
 
-I want to build systems that educate, empower, and create opportunities for others.
+## Connect
 
-Technology is most valuable when it improves lives.
-
-## Let's Connect
-
-I'm always interested in connecting with learners, educators, developers, and builders who believe technology can create lasting impact.
+- **Portfolio & Contact:** [adnanabdullahi.com/contact](https://adnanabdullahi.com/#/contact)
+- **LinkedIn:** [linkedin.com/in/adnan-abdullahi-a85322172](https://www.linkedin.com/in/adnan-abdullahi-a85322172/)
+- **GitHub:** [github.com/adnan-abdullahi](https://github.com/adnan-abdullahi/)
